@@ -1,0 +1,5 @@
+{
+  "name": "glyph-medusa",
+  "owner": { "name": "WillO-OlliW" },
+  "plugins": [{ "name": "glyph-medusa", "source": "./" }]
+}
